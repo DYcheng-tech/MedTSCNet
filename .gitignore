@@ -1,0 +1,11 @@
+*.pyc
+*.log
+datasets/
+results/
+test.py
+*.ipynb
+/vis
+visualization/
+*.pt
+*.pth
+.opencode/
