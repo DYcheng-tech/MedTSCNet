@@ -4,6 +4,8 @@ A multimodal (vision + text) medical image segmentation model for chest X-ray an
 
 ## Overview
 
+![Overview of MedTSCNet](./overview.jpg)
+
 MedTSCNet combines a **ConvNeXtV2** vision backbone with a **BERT** text encoder through cross-modal adapters, enabling radiology report-guided segmentation. The model is trained on chest X-ray datasets (QaTa-COV19 / MosMedData) using distributed multi-GPU training (PyTorch DDP).
 
 ## Directory Structure
@@ -41,7 +43,7 @@ Segment/
 Install dependencies:
 
 ```bash
-pip install torch monai transformers einops torchmetrics colorama termcolor tqdm opencv-python pillow numpy
+pip install -r requirements.txt
 ```
 
 ## Dataset
