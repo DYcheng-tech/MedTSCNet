@@ -1,6 +1,5 @@
 *.pyc
 *.log
-datasets/
 results/
 test.py
 *.ipynb
